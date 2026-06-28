@@ -1,0 +1,767 @@
+{
+	"name": "EZChibi Model",
+	"texture": "Untitled32_20200924141439.png",
+	"texture_size": [ 64, 64 ],
+	"parts": [
+		{
+			"name": "body",
+			"position": [ 0, 5, 0 ],
+			"scale": [ 0.6, 0.45882, 0.6 ],
+			"bend": {
+				"offset": 6,
+				"size": 11,
+				"part": "upper",
+				"axis": [ "x", "y", "z" ],
+				"direction_min": [ -120, -90, -105 ],
+				"direction_max": [ 120, 90, 105 ]
+			},
+			"shapes": [
+				{
+					"type": "block",
+					"from": [ -4, 0, -2 ],
+					"to": [ 4, 12, 2 ],
+					"uv": [ 20, 20 ]
+				},
+				{
+					"type": "plane",
+					"from": [ -4, 0, 6.72222 ],
+					"to": [ 4, 12, 6.72222 ],
+					"uv": [ 20, 36 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -4, -1.9, 0 ],
+					"to": [ 4, 2.1, 0 ],
+					"uv": [ 20, 32 ],
+					"position": [ 0, 11.9, 0.1 ],
+					"rotation": [ -90, 0, 0 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -4, -1.20279, -30.90537 ],
+					"to": [ 4, 2.79721, -30.90537 ],
+					"uv": [ 28, 32 ],
+					"position": [ 0, 11.9, 0.1 ],
+					"rotation": [ -90, 0, 0 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, 0, 13.33333 ],
+					"to": [ 2, 12, 13.33333 ],
+					"uv": [ 28, 36 ],
+					"rotation": [ 0, 90, 0 ],
+					"scale": [ 1.06715, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, 0, 13.33333 ],
+					"to": [ 2, 12, 13.33333 ],
+					"uv": [ 16, 36 ],
+					"rotation": [ 0, -90, 0 ],
+					"scale": [ 1.06715, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -4, 0, -7.3 ],
+					"to": [ 4, 12, -7.3 ],
+					"uv": [ 32, 36 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				}
+			],
+			"parts": [
+				{
+					"name": "head",
+					"position": [ 0, 12, 0 ],
+					"scale": [ 1.5, 1.98591, 1.5 ],
+					"shapes": [
+						{
+							"type": "block",
+							"from": [ -4, 0, -4 ],
+							"to": [ 4, 8, 4 ],
+							"uv": [ 8, 8 ]
+						}
+					],
+					"parts": [
+						{
+							"name": "hat",
+							"position": [ 0, 0, 0 ],
+							"shapes": [
+								{
+									"type": "plane",
+									"from": [ -4, 0, 8 ],
+									"to": [ 4, 8, 8 ],
+									"uv": [ 40, 8 ],
+									"scale": [ 1, 1, 0.5 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -4, 0, 8 ],
+									"to": [ 4, 8, 8 ],
+									"uv": [ 56, 8 ],
+									"rotation": [ 0, -180, 0 ],
+									"scale": [ 1, 1, 0.5 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -4, -4, 16 ],
+									"to": [ 4, 4, 16 ],
+									"uv": [ 40, 0 ],
+									"rotation": [ -90, 0, 0 ],
+									"scale": [ 1, 1, 0.5 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -4, 0, 7.94444 ],
+									"to": [ 4, 8, 7.94444 ],
+									"uv": [ 32, 8 ],
+									"rotation": [ 0, -90, 0 ],
+									"scale": [ 1, 1, 0.5 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -4, 0, 7.9 ],
+									"to": [ 4, 8, 7.9 ],
+									"uv": [ 48, 8 ],
+									"rotation": [ 0, 90, 0 ],
+									"scale": [ 1, 1, 0.5 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -4, -4, -0.44444 ],
+									"to": [ 4, 4, -0.44444 ],
+									"uv": [ 48, 0 ],
+									"rotation": [ -90, 0, 0 ],
+									"scale": [ 1, 1, 0.5 ],
+									"3d": true
+								}
+							]
+						},
+						{
+							"name": "Simple Face Rig",
+							"texture": "Default texture.png",
+							"texture_size": [ 16, 16 ],
+							"position": [ 0, 0, 0 ],
+							"parts": [
+								{
+									"name": "Eye Parts",
+									"texture": "Default texture.png",
+									"texture_size": [ 16, 16 ],
+									"position": [ 0, 0, 0 ],
+									"parts": [
+										{
+											"name": "Blink (sacle y)",
+											"texture": "Default texture.png",
+											"texture_size": [ 16, 16 ],
+											"position": [ 0, 2.7, 0 ],
+											"parts": [
+												{
+													"name": "Pupils (Position//Color)",
+													"texture": "Default texture.png",
+													"texture_size": [ 16, 16 ],
+													"color_blend": "#1F1F1F",
+													"position": [ 0, 0, 0 ],
+													"parts": [
+														{
+															"name": "Pupil Right",
+															"texture": "Default texture.png",
+															"texture_size": [ 16, 16 ],
+															"position": [ -1.7, 0.3, 4 ],
+															"scale": [ 0.64252, 0.12049, 0.01 ],
+															"shapes": [
+																{
+																	"type": "block",
+																	"texture": "Default texture.png",
+																	"texture_size": [ 16, 16 ],
+																	"from": [ -8, -8.8, 0.10418 ],
+																	"to": [ 8, 7.2, 16.10418 ],
+																	"uv": [ 0, 0 ],
+																	"scale": [ 0.08, 1, 1 ]
+																}
+															]
+														},
+														{
+															"name": "Pupil Left",
+															"texture": "Default texture.png",
+															"texture_size": [ 16, 16 ],
+															"position": [ 1.6, 0.3, 4 ],
+															"scale": [ 0.64252, 0.12049, 0.01 ],
+															"shapes": [
+																{
+																	"type": "block",
+																	"texture": "Default texture.png",
+																	"texture_size": [ 16, 16 ],
+																	"from": [ -8, -8.8, 0.10418 ],
+																	"to": [ 8, 7.2, 16.10418 ],
+																	"uv": [ 0, 0 ],
+																	"scale": [ 0.08, 1, 1 ]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "right_arm",
+					"position": [ -5.8, 10, 0 ],
+					"rotation": [ 0, 0, -5.04224 ],
+					"scale": [ 0.84486, 0.9692, 0.89 ],
+					"bend": {
+						"offset": -4,
+						"part": "lower",
+						"axis": "x",
+						"direction_min": -120,
+						"direction_max": 0
+					},
+					"shapes": [
+						{
+							"type": "block",
+							"from": [ -2, -7.5, -2 ],
+							"to": [ 2, 1.5, 2 ],
+							"uv": [ 44, 20 ]
+						},
+						{
+							"type": "block",
+							"from": [ -2, -2.23529, -2 ],
+							"to": [ 2, 1.76471, 2 ],
+							"uv": [ 44, 36 ]
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -7.5, 6.6 ],
+							"to": [ 2, 1.5, 6.6 ],
+							"uv": [ 44, 36 ],
+							"scale": [ 1.04654, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -7.5, 6.6 ],
+							"to": [ 2, 1.5, 6.6 ],
+							"uv": [ 52, 36 ],
+							"rotation": [ 0, 180, 0 ],
+							"scale": [ 1.04654, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -7.5, 6.6 ],
+							"to": [ 2, 1.5, 6.6 ],
+							"uv": [ 40, 36 ],
+							"rotation": [ 0, -90, 0 ],
+							"scale": [ 1.07795, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -7.5, 6.6 ],
+							"to": [ 2, 1.5, 6.6 ],
+							"uv": [ 48, 36 ],
+							"rotation": [ 0, 90, 0 ],
+							"scale": [ 1.07795, 1, 0.3 ],
+							"3d": true
+						}
+					],
+					"parts": [
+						{
+							"name": "right_wrist",
+							"position": [ 0, -8, 0 ],
+							"bend": {
+								"offset": -0.2,
+								"size": 6,
+								"part": "lower",
+								"axis": [ "x", "z" ],
+								"direction_min": [ -30, -180 ],
+								"direction_max": [ 30, 180 ],
+								"invert": [ true, false ]
+							},
+							"shapes": [
+								{
+									"type": "block",
+									"from": [ -2, -2.5, -2 ],
+									"to": [ 2, 0.5, 2 ],
+									"uv": [ 44, 29 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2.5, 6.6 ],
+									"to": [ 2, 0.5, 6.6 ],
+									"uv": [ 44, 45 ],
+									"scale": [ 1.06141, 1, 0.3 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2.5, 6.6 ],
+									"to": [ 2, 0.5, 6.6 ],
+									"uv": [ 52, 45 ],
+									"rotation": [ 0, 180, 0 ],
+									"scale": [ 1.06141, 1, 0.3 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2.5, 6.6 ],
+									"to": [ 2, 0.5, 6.6 ],
+									"uv": [ 40, 45 ],
+									"rotation": [ 0, -90, 0 ],
+									"scale": [ 1.15606, 1, 0.3 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2.5, 6.6 ],
+									"to": [ 2, 0.5, 6.6 ],
+									"uv": [ 48, 45 ],
+									"rotation": [ 0, 90, 0 ],
+									"scale": [ 1.15606, 1, 0.3 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2, -5.50673 ],
+									"to": [ 2, 2, -5.50673 ],
+									"uv": [ 48, 32 ],
+									"position": [ 0, -4.3, 0 ],
+									"rotation": [ 90, 0, 0 ],
+									"scale": [ 1.0807, 1.20185, 0.321 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2, -8.06444 ],
+									"to": [ 2, 2, -8.06444 ],
+									"uv": [ 48, 16 ],
+									"position": [ 0, -5.2064, 0 ],
+									"rotation": [ 90, 0, 0 ],
+									"scale": [ 1, 1.20855, 0.29774 ],
+									"3d": true
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "left_arm",
+					"position": [ 5.8, 10, 0 ],
+					"rotation": [ 0, 0, 5.13658 ],
+					"scale": [ 0.84486, 0.9692, 0.89 ],
+					"bend": {
+						"offset": -4,
+						"part": "lower",
+						"axis": "x",
+						"direction_min": -120,
+						"direction_max": 0
+					},
+					"shapes": [
+						{
+							"type": "block",
+							"from": [ -2, -7.5, -2 ],
+							"to": [ 2, 1.5, 2 ],
+							"uv": [ 36, 52 ]
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -7.5, 6.6 ],
+							"to": [ 2, 1.5, 6.6 ],
+							"uv": [ 52, 52 ],
+							"scale": [ 1.04654, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -7.5, 6.6 ],
+							"to": [ 2, 1.5, 6.6 ],
+							"uv": [ 60, 52 ],
+							"rotation": [ 0, 180, 0 ],
+							"scale": [ 1.04654, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -7.5, 6.6 ],
+							"to": [ 2, 1.5, 6.6 ],
+							"uv": [ 48, 52 ],
+							"rotation": [ 0, 90, 0 ],
+							"scale": [ 1.07795, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -7.5, 6.6 ],
+							"to": [ 2, 1.5, 6.6 ],
+							"uv": [ 56, 52 ],
+							"rotation": [ 0, -90, 0 ],
+							"scale": [ 1.07795, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "block",
+							"from": [ -2, -2.23529, -2 ],
+							"to": [ 2, 1.76471, 2 ],
+							"uv": [ 52, 52 ]
+						}
+					],
+					"parts": [
+						{
+							"name": "left_wrist",
+							"position": [ 0, -8, 0 ],
+							"bend": {
+								"offset": -0.2,
+								"size": 6,
+								"part": "lower",
+								"axis": [ "x", "z" ],
+								"direction_min": [ -30, -180 ],
+								"direction_max": [ 30, 180 ],
+								"invert": [ true, false ]
+							},
+							"shapes": [
+								{
+									"type": "block",
+									"from": [ -2, -2.5, -2 ],
+									"to": [ 2, 0.5, 2 ],
+									"uv": [ 36, 61 ]
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2.5, 6.6 ],
+									"to": [ 2, 0.5, 6.6 ],
+									"uv": [ 52, 61 ],
+									"scale": [ 1.06141, 1, 0.3 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2.5, 6.6 ],
+									"to": [ 2, 0.5, 6.6 ],
+									"uv": [ 60, 61 ],
+									"rotation": [ 0, 180, 0 ],
+									"scale": [ 1.06141, 1, 0.3 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2.5, 6.6 ],
+									"to": [ 2, 0.5, 6.6 ],
+									"uv": [ 48, 61 ],
+									"rotation": [ 0, -90, 0 ],
+									"scale": [ 1.15606, 1, 0.3 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2.5, 6.6 ],
+									"to": [ 2, 0.5, 6.6 ],
+									"uv": [ 56, 61 ],
+									"rotation": [ 0, 90, 0 ],
+									"scale": [ 1.15606, 1, 0.3 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2, -5.50673 ],
+									"to": [ 2, 2, -5.50673 ],
+									"uv": [ 56, 48 ],
+									"position": [ 0, -4.3, 0 ],
+									"rotation": [ 90, 0, 0 ],
+									"scale": [ 1.0807, 1.20185, 0.321 ],
+									"3d": true
+								},
+								{
+									"type": "plane",
+									"from": [ -2, -2, -8.06444 ],
+									"to": [ 2, 2, -8.06444 ],
+									"uv": [ 48, 16 ],
+									"position": [ 0, -5.2064, 0 ],
+									"rotation": [ 90, 0, 0 ],
+									"scale": [ 1, 1.20855, 0.29774 ],
+									"3d": true
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "right_leg",
+			"position": [ -1.1, 4.5, 0 ],
+			"scale": [ 0.6, 0.4, 0.6 ],
+			"bend": {
+				"offset": -4,
+				"part": "lower",
+				"axis": "x",
+				"direction_min": 0,
+				"direction_max": 120
+			},
+			"shapes": [
+				{
+					"type": "block",
+					"from": [ -2, -7, -2 ],
+					"to": [ 2, 1, 2 ],
+					"uv": [ 4, 20 ]
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -7, 6.72222 ],
+					"to": [ 2, 0, 6.72222 ],
+					"uv": [ 4, 36 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -7, 6.72222 ],
+					"to": [ 2, 0, 6.72222 ],
+					"uv": [ 0, 36 ],
+					"rotation": [ 0, -90, 0 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -7, 6.72222 ],
+					"to": [ 2, 0, 6.72222 ],
+					"uv": [ 12, 36 ],
+					"rotation": [ 0, -180, 0 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -7, 6.72222 ],
+					"to": [ 2, 0, 6.72222 ],
+					"uv": [ 8, 36 ],
+					"rotation": [ 0, -270, 0 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -2, -7.64304 ],
+					"to": [ 2, 2, -7.64304 ],
+					"uv": [ 8, 32 ],
+					"position": [ 0, -14.8064, 0 ],
+					"rotation": [ 90, 0, 0 ],
+					"scale": [ 0.997, 1.49712, 0.29774 ],
+					"3d": true
+				}
+			],
+			"parts": [
+				{
+					"name": "right_foot",
+					"position": [ 0, -7.5, 0 ],
+					"bend": {
+						"offset": -1.4,
+						"size": 6,
+						"part": "lower",
+						"axis": [ "x", "z" ]
+					},
+					"shapes": [
+						{
+							"type": "block",
+							"from": [ -2, -4.5, -2 ],
+							"to": [ 2, 0.5, 2 ],
+							"uv": [ 4, 27 ]
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -2, -7.64304 ],
+							"to": [ 2, 2, -7.64304 ],
+							"uv": [ 8, 16 ],
+							"position": [ 0, -7.5064, 0 ],
+							"rotation": [ 90, 0, 0 ],
+							"scale": [ 1.01916, 1.5168, 0.29774 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -4.5, 6.66667 ],
+							"to": [ 2, 0.5, 6.66667 ],
+							"uv": [ 4, 43 ],
+							"scale": [ 1, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -4.5, 6.66667 ],
+							"to": [ 2, 0.5, 6.66667 ],
+							"uv": [ 0, 43 ],
+							"rotation": [ 0, -90, 0 ],
+							"scale": [ 1, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -4.5, 6.66667 ],
+							"to": [ 2, 0.5, 6.66667 ],
+							"uv": [ 12, 43 ],
+							"rotation": [ 0, -180, 0 ],
+							"scale": [ 1, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -4.5, 6.66667 ],
+							"to": [ 2, 0.5, 6.66667 ],
+							"uv": [ 8, 43 ],
+							"rotation": [ 0, -270, 0 ],
+							"scale": [ 1, 1, 0.3 ],
+							"3d": true
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "left_leg",
+			"position": [ 1.1, 4.5, 0 ],
+			"scale": [ 0.6, 0.4, 0.6 ],
+			"bend": {
+				"offset": -4,
+				"part": "lower",
+				"axis": "x",
+				"direction_min": 0,
+				"direction_max": 120
+			},
+			"shapes": [
+				{
+					"type": "block",
+					"from": [ -2, -7, -2 ],
+					"to": [ 2, 1, 2 ],
+					"uv": [ 20, 52 ]
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -7, 6.72222 ],
+					"to": [ 2, 0, 6.72222 ],
+					"uv": [ 4, 52 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -7, 6.72222 ],
+					"to": [ 2, 0, 6.72222 ],
+					"uv": [ 0, 52 ],
+					"rotation": [ 0, -90, 0 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -7, 6.72222 ],
+					"to": [ 2, 0, 6.72222 ],
+					"uv": [ 12, 52 ],
+					"rotation": [ 0, -180, 0 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -7, 6.72222 ],
+					"to": [ 2, 0, 6.72222 ],
+					"uv": [ 8, 52 ],
+					"rotation": [ 0, -270, 0 ],
+					"scale": [ 1, 1, 0.3 ],
+					"3d": true
+				},
+				{
+					"type": "plane",
+					"from": [ -2, -2, -7.64304 ],
+					"to": [ 2, 2, -7.64304 ],
+					"uv": [ 8, 48 ],
+					"position": [ 0, -14.8064, 0 ],
+					"rotation": [ 90, 0, 0 ],
+					"scale": [ 0.997, 1.49712, 0.29774 ],
+					"3d": true
+				}
+			],
+			"parts": [
+				{
+					"name": "left_foot",
+					"position": [ 0, -7.5, 0 ],
+					"bend": {
+						"offset": -1.4,
+						"size": 6,
+						"part": "lower",
+						"axis": [ "x", "z" ]
+					},
+					"shapes": [
+						{
+							"type": "block",
+							"from": [ -2, -4.5, -2 ],
+							"to": [ 2, 0.5, 2 ],
+							"uv": [ 20, 59 ]
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -2, -7.64304 ],
+							"to": [ 2, 2, -7.64304 ],
+							"uv": [ 24, 48 ],
+							"position": [ 0, -7.5064, 0 ],
+							"rotation": [ 90, 0, 0 ],
+							"scale": [ 1.01916, 1.5168, 0.29774 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -4.5, 6.66667 ],
+							"to": [ 2, 0.5, 6.66667 ],
+							"uv": [ 4, 59 ],
+							"scale": [ 1, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -4.5, 6.66667 ],
+							"to": [ 2, 0.5, 6.66667 ],
+							"uv": [ 0, 59 ],
+							"rotation": [ 0, -90, 0 ],
+							"scale": [ 1, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -4.5, 6.66667 ],
+							"to": [ 2, 0.5, 6.66667 ],
+							"uv": [ 12, 59 ],
+							"rotation": [ 0, -180, 0 ],
+							"scale": [ 1, 1, 0.3 ],
+							"3d": true
+						},
+						{
+							"type": "plane",
+							"from": [ -2, -4.5, 6.66667 ],
+							"to": [ 2, 0.5, 6.66667 ],
+							"uv": [ 8, 59 ],
+							"rotation": [ 0, -270, 0 ],
+							"scale": [ 1, 1, 0.3 ],
+							"3d": true
+						}
+					]
+				}
+			]
+		}
+	]
+}
